@@ -12,11 +12,11 @@ public class Mago extends Personagem{
     public void ataque(Personagem alvo) {
         int danoAtaque = 30;
         int custoManaAtaqueEspecial = 5;
-        if (mana - custoManaAtaqueEspecial < 0){
+        if (this.mana - custoManaAtaqueEspecial < 0){
             System.out.println("Ataque especial falhou, mana insuficiente");
         } else {
             alvo.receberDano(danoAtaque);
-            mana -=5;
+            this.mana -=5;
         }
     }
 }

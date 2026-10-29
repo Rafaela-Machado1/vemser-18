@@ -1,6 +1,6 @@
 package ecommerce;
 
-public class ProdutoFisico extends Produto{
+public class ProdutoFisico extends Produto {
     private double peso;
     private double taxaFrete;
 
@@ -12,6 +12,6 @@ public class ProdutoFisico extends Produto{
 
     @Override
     public double calcularPrecoFinal() {
-        return getPrecoBase() + this.peso*taxaFrete;
+        return getPrecoBase() + this.peso * this.taxaFrete;
     }
 }

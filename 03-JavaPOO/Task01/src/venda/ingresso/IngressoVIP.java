@@ -1,6 +1,6 @@
 package venda.ingresso;
 
-public class IngressoVIP extends Ingresso{
+public class IngressoVIP extends Ingresso {
     private double valorCamarote;
     private boolean temOpenBar;
 

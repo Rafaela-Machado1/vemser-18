@@ -23,13 +23,13 @@ public class Imovel {
         return valorBaseAluguel;
     }
 
-    public double calcularValorTotalLocacao(){
+    public double calcularValorTotalLocacao() {
         return this.valorBaseAluguel;
     }
 
     public void exibirInformacoes() {
-        System.out.println("Endereço: " + endereco);
-        System.out.println("Área Total: " + areaTotal);
+        System.out.println("Endereço: " + this.endereco);
+        System.out.println("Área Total: " + this.areaTotal);
         System.out.println("Valor Base do Aluguel: " + calcularValorTotalLocacao());
     }
 }

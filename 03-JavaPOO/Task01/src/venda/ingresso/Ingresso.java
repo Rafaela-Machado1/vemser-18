@@ -17,7 +17,7 @@ public class Ingresso {
         return precoBase;
     }
 
-    public double calcularPrecoFinal(){
+    public double calcularPrecoFinal() {
         return this.precoBase;
     }
 

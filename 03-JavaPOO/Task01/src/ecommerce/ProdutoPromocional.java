@@ -1,6 +1,6 @@
 package ecommerce;
 
-public class ProdutoPromocional extends Produto{
+public class ProdutoPromocional extends Produto {
     private double descontoPercentual;
 
     public ProdutoPromocional(String nome, double precoBase) {
@@ -10,6 +10,6 @@ public class ProdutoPromocional extends Produto{
 
     @Override
     public double calcularPrecoFinal() {
-        return getPrecoBase()-(getPrecoBase()*(10.0 /100));
+        return getPrecoBase() - (getPrecoBase() * (10.0 / 100));
     }
 }

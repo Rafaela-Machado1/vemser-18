@@ -10,6 +10,6 @@ public class ProdutoDigital extends Produto {
 
     @Override
     public double calcularPrecoFinal() {
-        return getPrecoBase() + (this.tamanhoArquivoMB*0.1);
+        return getPrecoBase() + (this.tamanhoArquivoMB * 0.1);
     }
 }

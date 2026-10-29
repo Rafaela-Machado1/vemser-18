@@ -1,6 +1,6 @@
 package venda.ingresso;
 
-public class IngressoMeia extends Ingresso{
+public class IngressoMeia extends Ingresso {
     private String documentoComprobatorio;
     private double percentualDesconto;
 
@@ -12,6 +12,6 @@ public class IngressoMeia extends Ingresso{
 
     @Override
     public double calcularPrecoFinal() {
-        return (this.getPrecoBase() - (getPrecoBase()*this.percentualDesconto));
+        return (this.getPrecoBase() - (getPrecoBase() * this.percentualDesconto));
     }
 }

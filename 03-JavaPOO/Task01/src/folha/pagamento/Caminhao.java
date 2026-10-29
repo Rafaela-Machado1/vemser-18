@@ -1,6 +1,6 @@
 package folha.pagamento;
 
-public class Caminhao extends Veiculo{
+public class Caminhao extends Veiculo {
     private double capacidadeCargaToneladas;
     private int quantidadeEixos;
 
@@ -14,20 +14,20 @@ public class Caminhao extends Veiculo{
     public double calcularImposto() {
         double imposto = 0;
 
-        if (this.capacidadeCargaToneladas >= 50){
-            imposto += getPrecoBase()*0.1;
+        if (this.capacidadeCargaToneladas >= 50) {
+            imposto += getPrecoBase() * 0.1;
         } else if (this.capacidadeCargaToneladas >= 30) {
-            imposto += getPrecoBase()*0.15;
+            imposto += getPrecoBase() * 0.15;
         } else {
-            imposto += getPrecoBase()*0.2;
+            imposto += getPrecoBase() * 0.2;
         }
 
-        if (this.quantidadeEixos >= 5){
-            imposto += getPrecoBase()*0.1;
-        } else if (this.quantidadeEixos >=3) {
-            imposto += getPrecoBase()*0.15;
+        if (this.quantidadeEixos >= 5) {
+            imposto += getPrecoBase() * 0.1;
+        } else if (this.quantidadeEixos >= 3) {
+            imposto += getPrecoBase() * 0.15;
         } else {
-            imposto += getPrecoBase()*0.2;
+            imposto += getPrecoBase() * 0.2;
         }
 
         return imposto;

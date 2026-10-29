@@ -8,15 +8,19 @@ public class Main {
         Scanner ler = new Scanner(System.in);
         ArrayList<Ingresso> ingressos = new ArrayList<>();
 
-        System.out.println("Digite 1 para preencher um novo ingresso ou 2 para sair");
+        System.out.println("Digite:");
+        System.out.println("| 1 | para preencher um novo ingresso");
+        System.out.println("| 2 | para sair");
         int decisaoUsuario = ler.nextInt();
         ler.nextLine();
 
-        System.out.println("Digite 1 para preencher um Ingresso Vip ou 2 para um Ingresso Meia-Entrada");
+        System.out.println("Digite:");
+        System.out.println("| 1 | para preencher um ingresso Vip");
+        System.out.println("| 2 | para preencher um ingresso Meia-Entrada");
         int tipoIngresso = ler.nextInt();
         ler.nextLine();
 
-        while (decisaoUsuario == 1){
+        while (decisaoUsuario == 1) {
 
             System.out.println("Nome do evento: ");
             String nomeEvento = ler.nextLine();
@@ -32,7 +36,7 @@ public class Main {
                 boolean temOpenBar = ler.nextBoolean();
                 ler.nextLine();
 
-                ingressos.add(new IngressoVIP(nomeEvento,precoBase,valorCamarote,temOpenBar));
+                ingressos.add(new IngressoVIP(nomeEvento, precoBase, valorCamarote, temOpenBar));
             } else {
                 System.out.println("Documento Comprobatório: ");
                 String documentoComprobatorio = ler.nextLine();
@@ -42,27 +46,32 @@ public class Main {
                 double percentualDesconto = ler.nextDouble();
                 ler.nextLine();
 
-                ingressos.add(new IngressoMeia(nomeEvento,precoBase,documentoComprobatorio,percentualDesconto));
+                ingressos.add(new IngressoMeia(nomeEvento, precoBase, documentoComprobatorio, percentualDesconto));
             }
 
-            if (decisaoUsuario == 2){
+            if (decisaoUsuario == 2) {
                 break;
             } else {
-                System.out.println("Digite 1 para preencher um novo ingresso ou 2 para sair");
+                System.out.println("Digite:");
+                System.out.println("| 1 | para preencher um novo ingresso");
+                System.out.println("| 2 | para sair");
                 decisaoUsuario = ler.nextInt();
                 ler.nextLine();
 
-                if (decisaoUsuario == 1){
-                    System.out.println("Digite 1 para preencher um Ingresso Vip ou 2 para um Ingresso Meia-Entrada");
+                if (decisaoUsuario == 1) {
+                    System.out.println("Digite:");
+                    System.out.println("| 1 | para preencher um ingresso Vip");
+                    System.out.println("| 2 | para preencher um ingresso Meia-Entrada");
                     tipoIngresso = ler.nextInt();
                     ler.nextLine();
                 }
             }
         }
 
-        System.out.println("\n--- Lista Ingressos ---");
+        System.out.println("--- Lista Ingressos ---");
         for (Ingresso ingresso : ingressos) {
             ingresso.exibirInformacoes();
+            System.out.println("-------------");
         }
     }
 }

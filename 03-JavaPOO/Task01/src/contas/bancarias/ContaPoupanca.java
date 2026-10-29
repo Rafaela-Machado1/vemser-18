@@ -1,13 +1,13 @@
 package contas.bancarias;
 
-public class ContaPoupanca extends ContaBancaria{
+public class ContaPoupanca extends ContaBancaria {
     public ContaPoupanca(String titular, int numeroConta, double saldo) {
         super(titular, numeroConta, saldo);
     }
 
     @Override
     public void sacar(double valorSaque) {
-        if (getSaldo() - valorSaque <0){
+        if (getSaldo() - valorSaque < 0) {
             return;
         } else {
             super.sacar(valorSaque);

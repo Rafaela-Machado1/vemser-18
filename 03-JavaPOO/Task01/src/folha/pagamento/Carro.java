@@ -1,6 +1,6 @@
 package folha.pagamento;
 
-public class Carro extends Veiculo{
+public class Carro extends Veiculo {
     private int quantidadeDePortas;
     private boolean temArCondicionado;
 
@@ -12,11 +12,10 @@ public class Carro extends Veiculo{
 
     @Override
     public double calcularImposto() {
-        if (getPrecoBase() >300000.0 ){
-            return getPrecoBase()*0.5;
-        }
-        else {
-            return getPrecoBase()*0.3;
+        if (getPrecoBase() > 300000.0) {
+            return getPrecoBase() * 0.5;
+        } else {
+            return getPrecoBase() * 0.3;
         }
     }
 
