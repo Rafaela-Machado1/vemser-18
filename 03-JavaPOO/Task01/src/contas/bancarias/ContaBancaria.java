@@ -27,6 +27,12 @@ public class ContaBancaria {
         this.saldo -= valorSaque;
     }
 
+    public double renderRendimento(double taxa) {
+        double rendimento = getSaldo() * taxa;
+        depositar(rendimento);
+        return getSaldo();
+    }
+
     public void exibirInformacoes() {
         System.out.println("Titular: " + titular);
         System.out.println("Saldo: " + saldo);

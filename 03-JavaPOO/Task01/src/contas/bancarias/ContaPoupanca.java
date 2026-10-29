@@ -14,16 +14,9 @@ public class ContaPoupanca extends ContaBancaria {
         }
     }
 
+    @Override
     public double renderRendimento(double taxa) {
-        double rendimento = getSaldo() * taxa;
-        depositar(rendimento);
-        return getSaldo();
+        return super.renderRendimento(taxa);
     }
-
-    public void exibirInformacoes() {
-        System.out.println("Titular: " + getTitular());
-        System.out.println("Saldo: " + getSaldo());
-    }
-
 }
 
