@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça nossas modalidades e coberturas."
+    />
+
+    <title>Planos e coberturas | Vitalis Saúde</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">
+      Ir para o conteúdo principal
+    </a>
+
+    <header>
+      <div
+        class="barra-acessibilidade"
+        role="group"
+        aria-label="Controles de acessibilidade"
+      >
+        <button
+          type="button"
+          id="diminuir-fonte"
+          aria-label="A- Diminuir fonte"
+        >
+          A-
+        </button>
+
+        <button
+          type="button"
+          id="aumentar-fonte"
+          aria-label="A+ Aumentar fonte"
+        >
+          A+
+        </button>
+
+        <button type="button" id="alternar-contraste" aria-pressed="false">
+          Alto contraste
+        </button>
+      </div>
+
+      <div class="cabecalho-principal">
+        <a href="index.html" class="logo">
+          <img
+            src="img/logo.png"
+            alt="Vitalis Saúde - Início"
+            width="160"
+            height="40"
+          />
+        </a>
+
+        <nav aria-label="Navegação principal">
+          <ul>
+            <li>
+              <a href="index.html"> Início </a>
+            </li>
+
+            <li>
+              <a href="planos.html" aria-current="page"> Planos e coberturas </a>
+            </li>
+
+            <li>
+              <a href="contato.html"> Contato </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+      <h1>Planos e coberturas</h1>
+
+      <p>
+        Conheça nossas modalidades e escolha o plano ideal para suas
+        necessidades.
+      </p>
+
+      <section>
+        <h2>Nossos planos</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Plano individual</h3>
+            <p>Cuidado personalizado para você.</p>
+            <a href="contato.html"> Cotação do plano individual </a>
+          </article>
+
+          <article class="card">
+            <h3>Plano familiar</h3>
+            <p>Proteção para toda a sua família.</p>
+            <a href="contato.html"> Cotação do plano familiar </a>
+          </article>
+
+          <article class="card">
+            <h3>Plano empresarial</h3>
+            <p>Saúde e bem-estar para sua equipe.</p>
+            <a href="contato.html"> Cotação do plano empresarial </a>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Coberturas e carências</h2>
+
+        <table>
+          <caption>
+            Prazos ilustrativos de carência
+          </caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Procedimento</th>
+              <th scope="col">Carência</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th scope="row">Urgência e emergência</th>
+              <td>24 horas</td>
+            </tr>
+            <tr>
+              <th scope="row">Consultas</th>
+              <td>30 dias</td>
+            </tr>
+            <tr>
+              <th scope="row">Exames</th>
+              <td>90 dias</td>
+            </tr>
+            <tr>
+              <th scope="row">Partos a termo</th>
+              <td>300 dias</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>Informações fictícias para fins acadêmicos.</p>
+      </section>
+    </main>
+
+    <footer>
+      <section aria-labelledby="titulo-institucional">
+        <h2 id="titulo-institucional">Vitalis Saúde</h2>
+
+        <p>Cuidado que acompanha você.</p>
+
+        <p>Operadora fictícia de plano de saúde.</p>
+      </section>
+
+      <section aria-labelledby="titulo-atendimento">
+        <h2 id="titulo-atendimento">Canais de atendimento</h2>
+
+        <ul>
+          <li>
+            <a href="contato.html"> Central de atendimento </a>
+          </li>
+
+          <li>
+            <a href="contato.html"> Ouvidoria </a>
+          </li>
+
+          <li>Emergência: canal ilustrativo</li>
+        </ul>
+      </section>
+
+      <p>
+        &copy; <span id="ano-atual">2026</span>
+        Vitalis Saúde. Todos os direitos reservados.
+      </p>
+    </footer>
+  </body>
+</html>
